@@ -4,14 +4,14 @@ plugins {
 }
 
 android {
-    namespace = "com.dinkes.heri.workmanagerexample"
+    namespace = "com.example.andriano.workmanagerexample"
     compileSdk = 36
     buildFeatures {
         viewBinding = true
     }
 
     defaultConfig {
-        applicationId = "com.dinkes.heri.workmanagerexample"
+        applicationId = "com.example.andriano.workmanagerexample"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

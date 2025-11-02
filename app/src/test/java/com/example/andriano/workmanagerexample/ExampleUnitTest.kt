@@ -1,4 +1,4 @@
-package com.dinkes.heri.workmanagerexample
+package com.example.andriano.workmanagerexample
 
 import org.junit.Test
 

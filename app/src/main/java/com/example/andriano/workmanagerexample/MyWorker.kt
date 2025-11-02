@@ -1,4 +1,4 @@
-package com.dinkes.heri.workmanagerexample
+package com.example.andriano.workmanagerexample
 
 import android.content.Context
 import android.util.Log

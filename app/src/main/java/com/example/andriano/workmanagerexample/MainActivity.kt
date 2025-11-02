@@ -1,4 +1,4 @@
-package com.dinkes.heri.workmanagerexample
+package com.example.andriano.workmanagerexample
 
 import android.os.Bundle
 import android.view.View
@@ -14,7 +14,7 @@ import androidx.work.WorkInfo
 import androidx.work.WorkManager
 import androidx.work.WorkQuery
 import androidx.work.workDataOf
-import com.dinkes.heri.workmanagerexample.databinding.ActivityMainBinding
+import com.example.andriano.workmanagerexample.databinding.ActivityMainBinding
 import java.util.UUID
 import java.util.concurrent.TimeUnit
 
